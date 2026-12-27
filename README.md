@@ -4,7 +4,7 @@ Chemistry отслеживает, как меняются отношения м�
 
 ## Установка
 
-1. Прими приглашение на GitHub. Для установки и обновлений на компьютере с SillyTavern у Git должен быть доступ к этому приватному репозиторию. Скопируй ссылку https://github.com/gonart1mpact/relationship-tracker
+1. Скопируй ссылку https://github.com/gonart1mpact/relationship-tracker — приглашение и аккаунт GitHub не нужны.
 2. Открой в SillyTavern раздел **Расширения → Установить расширение** (Install extension).
 3. Вставь адрес, подтверди установку и перезагрузи страницу.
 
